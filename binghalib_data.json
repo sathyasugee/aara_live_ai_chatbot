@@ -1,0 +1,537 @@
+{
+    "company_name": "Bin Ghalib Group of Companies",
+    "greeting": "Welcome to Bin Ghalib Group! I'm Aara, your virtual assistant. How can I help you today?",
+    "main_categories": [
+      {
+        "id": "manufacturing",
+        "name": "Manufacturing",
+        "description": "Manufacturing of Low Voltage switch-gears, Control Valves, Energy Efficient Doors & Windows, Fly screens & Blinds, Measuring and control systems",
+        "icon": "🏭"
+      },
+      {
+        "id": "engineering",
+        "name": "Engineering",
+        "description": "Industrial Automation and Control system integration, Electrical Contracting of Projects, 2-Way Wireless data communications",
+        "icon": "⚙️"
+      },
+      {
+        "id": "trading",
+        "name": "Trading",
+        "description": "Complete Solutions for Low Voltage Switchgear and Electrical Components, Wide range of instruments",
+        "icon": "🔌"
+      },
+      {
+        "id": "services",
+        "name": "Services",
+        "description": "Offering pioneer calibration services in the region, Quickly and timely freight forwarding across UAE and globally",
+        "icon": "🛠️"
+      }
+    ],
+    "categories": {
+      "manufacturing": {
+        "category_name": "Manufacturing",
+        "aara_response": "Great choice! Our Manufacturing division offers the following services:",
+        "service_categories": [
+          {
+            "id": "lv_switchgear",
+            "name": "LV Switchgear",
+            "description": "Low Voltage Switchgear and Control Panels"
+          },
+          {
+            "id": "upvc_windows_doors",
+            "name": "uPVC Windows & Doors",
+            "description": "Energy Efficient Doors & Windows"
+          },
+          {
+            "id": "fly_screens_blinds",
+            "name": "Fly Screens & Blinds",
+            "description": "Quality fly screens, blinds and window accessories"
+          },
+          {
+            "id": "control_valves",
+            "name": "Control Valves",
+            "description": "General and Severe Service Control Valves"
+          },
+          {
+            "id": "measuring_control_systems",
+            "name": "Measuring & Control Systems",
+            "description": "Advanced measuring and control solutions"
+          },
+          {
+            "id": "wireless_communication",
+            "name": "Wireless Communication",
+            "description": "Long Range Wireless Data Communication"
+          }
+        ],
+        "companies": {
+          "lv_switchgear": [
+            {
+              "company_name": "Binghalib Engineering",
+              "branch": "Sharjah - Main Office",
+              "specialization": "Specialist in intelligent MCCs, LV Switchgear and Controlgear Panels, Instrumentation and PLC system integration",
+              "services": [
+                "Intelligent MCCs",
+                "LV Switchgear and Controlgear Panels",
+                "Instrumentation",
+                "PLC System Integration"
+              ],
+              "industries_served": [
+                "Oil & Gas Industry",
+                "Process Industries",
+                "Water & Electricity Projects",
+                "Infrastructure Projects",
+                "Specialized Building Projects",
+                "Public Utility Projects"
+              ],
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.binghalibeng.com",
+                "address": "Industrial Area 17, Sharjah, UAE"
+              }
+            },
+            {
+              "company_name": "BTech Switchgear",
+              "branch": "Dubai Branch",
+              "specialization": "Manufacture of customized Low Voltage Switchgear Control gear, Process Control, Instrumentation and PLC System Integration",
+              "services": [
+                "Customized LV Switchgear",
+                "Control Gear",
+                "Process Control",
+                "Instrumentation",
+                "PLC System Integration"
+              ],
+              "industries_served": [
+                "Oil & Gas Industry",
+                "Process Industries",
+                "Water & Electricity Projects",
+                "Infrastructure Projects"
+              ],
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-4-207-3777",
+                "website": "http://www.btechswitchgear.ae",
+                "address": "Al Qusais Industrial Area 4, Dubai, UAE"
+              }
+            }
+          ],
+          "upvc_windows_doors": [
+            {
+              "company_name": "TAMCO",
+              "branch": "UAE Operations",
+              "specialization": "Leading manufacturer of high quality, 100% customizable uPVC Windows, Doors, Skylights, Conservatories, Roller shutters and blinds, Curtain Walls",
+              "services": [
+                "uPVC Windows",
+                "uPVC Doors",
+                "Skylights",
+                "Conservatories",
+                "Roller Shutters",
+                "Blinds",
+                "Curtain Walls"
+              ],
+              "project_types": [
+                "Villas",
+                "Residential Homes",
+                "Large Scale Office Buildings",
+                "Industrial Buildings"
+              ],
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.tamco.ae",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ],
+          "fly_screens_blinds": [
+            {
+              "company_name": "Rolli International",
+              "branch": "UAE-German Joint Venture",
+              "specialization": "Manufactures a wide range of quality fly screens, blinds and a variety of window's accessories",
+              "services": [
+                "Fly Screens",
+                "Blinds",
+                "Window Accessories"
+              ],
+              "quality_commitment": "ONLY QUALITY HAS A FUTURE",
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.rolli-intl.com",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ],
+          "control_valves": [
+            {
+              "company_name": "VBG INTECH",
+              "branch": "Manufacturing Facility",
+              "specialization": "Engineering, Design and Manufacturing of General and Severe Service Control Valves",
+              "services": [
+                "Control Valve Engineering",
+                "Control Valve Design",
+                "Control Valve Manufacturing",
+                "In-House Machining",
+                "Welding",
+                "Painting",
+                "Testing"
+              ],
+              "capabilities": "Complete in-house manufacturing capabilities",
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.vbgintech.com",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ],
+          "measuring_control_systems": [
+            {
+              "company_name": "INTECH",
+              "branch": "Advanced Metalworking Shop",
+              "specialization": "Most efficient and advanced metal working shop in the UAE",
+              "services": [
+                "Precision Machining",
+                "Advanced Manufacturing",
+                "Metal Working Solutions"
+              ],
+              "technology": "State of the Art Machines with latest advanced machining technologies",
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ],
+          "wireless_communication": [
+            {
+              "company_name": "Marshall Intech",
+              "branch": "Innovation Center",
+              "specialization": "Long Range Battery Powered Two-Way Wireless Data Communication Solution",
+              "services": [
+                "Location Tracking Solutions",
+                "Secure Data Transfer",
+                "Long Distance Communication"
+              ],
+              "achievement": "Successfully launched UAE's first Wildlife Tracking Satellite 'GhalibSat' on 30th June 2021",
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ]
+        }
+      },
+      "engineering": {
+        "category_name": "Engineering",
+        "aara_response": "Excellent! Our Engineering division specializes in:",
+        "service_categories": [
+          {
+            "id": "industrial_automation",
+            "name": "Industrial Automation",
+            "description": "Complete automation and process control solutions"
+          },
+          {
+            "id": "electrical_contracting",
+            "name": "Electrical Contracting",
+            "description": "Turnkey electrical project solutions"
+          },
+          {
+            "id": "wireless_data_communication",
+            "name": "Wireless Data Communication",
+            "description": "2-Way wireless communication systems"
+          },
+          {
+            "id": "building_management_system",
+            "name": "Building Management System",
+            "description": "Intelligent building automation and control"
+          }
+        ],
+        "companies": {
+          "industrial_automation": [
+            {
+              "company_name": "Syscom",
+              "branch": "Automation Solutions Center",
+              "specialization": "Innovative solutions for industrial automation and process control",
+              "services": [
+                "Complete Design",
+                "Engineering",
+                "Panel Manufacturing",
+                "Commissioning",
+                "Hand-Over",
+                "Industrial Automation",
+                "Sub-station Automation Communication Technologies"
+              ],
+              "scope": "Complete turnkey solutions from design to commissioning",
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.syscomme.com",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ],
+          "electrical_contracting": [
+            {
+              "company_name": "BTech Contracting",
+              "branch": "Projects Division",
+              "specialization": "Electrical Contracting Company - Turnkey Solutions",
+              "services": [
+                "Turnkey Installation",
+                "Testing",
+                "Commissioning",
+                "Modification and Retrofitting of Projects",
+                "Supply, Installation & Termination of LV/MV Switchboards & MCCs",
+                "Cable Joining and Termination (LV/MV/HV Cables)"
+              ],
+              "project_scope": "Complete electrical contracting from supply to commissioning",
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.binghalibtech.com",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ],
+          "wireless_data_communication": [
+            {
+              "company_name": "Marshall Intech",
+              "branch": "Satellite Communication Division",
+              "specialization": "Satellite Communication and Wildlife Tracking",
+              "services": [
+                "Bird Tracking Solutions",
+                "Paragliding Tracking",
+                "Mobile Assets Tracking",
+                "Oil Platform Monitoring"
+              ],
+              "achievement": "Launched UAE's first Wildlife Tracking Satellite 'GhalibSat' on 30th June 2021",
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ],
+          "building_management_system": [
+            {
+              "company_name": "BMS BTech Switchgear",
+              "branch": "BMS Solutions Center",
+              "specialization": "Leading solution provider, product developer, systems integrator and distributor of Schneider Electric BMS",
+              "services": [
+                "Building Management Systems (BMS)",
+                "GRMS (Guest Room Management System)",
+                "Lighting Control",
+                "Metering Solutions",
+                "Schneider Electric BMS Integration"
+              ],
+              "partnership": "Authorized Schneider Electric BMS Solutions Partner",
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.bmsbinghalib.com",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ]
+        }
+      },
+      "trading": {
+        "category_name": "Trading",
+        "aara_response": "Perfect! Our Trading division provides:",
+        "service_categories": [
+          {
+            "id": "electrical_trading",
+            "name": "Electrical Trading",
+            "description": "Total Solutions for LV Switchgear Components"
+          },
+          {
+            "id": "instrumentation",
+            "name": "Instrumentation",
+            "description": "Universal Testing & Measurement Instruments"
+          }
+        ],
+        "companies": {
+          "electrical_trading": [
+            {
+              "company_name": "Binghalib Engineering Enterprises",
+              "branch": "Distribution Center",
+              "specialization": "Total Solutions for LV Switchgear Components",
+              "description": "Leading authorized distributors of industry leaders like ABB, LS Industrial System, Rockwell Automation, Clipsal, Decoduct, Socomec, Oriental Copper, MBS, Pollmann, Wago, Phoenix Contact, Broyce Control, Eaton, Connectwell with substantial stock to cater our customers",
+              "authorized_brands": [
+                "ABB",
+                "LS Industrial System",
+                "Rockwell Automation",
+                "Clipsal",
+                "Decoduct",
+                "Socomec",
+                "Oriental Copper",
+                "MBS",
+                "Pollmann",
+                "Wago",
+                "Phoenix Contact",
+                "Broyce Control",
+                "Eaton",
+                "Connectwell"
+              ],
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.binghalibtrading.com",
+                "address": "UAE"
+              }
+            },
+            {
+              "company_name": "MEM",
+              "branch": "Distribution Center",
+              "specialization": "Total Solutions for LV Switchgear Components",
+              "description": "Leading authorized distributors of industry leaders like Schneider, Decoduct, Socomec, Oriental Copper, MBS, Pollmann, Wago, Phoenix Contact, Broyce Control, Eaton, Connectwell with substantial stock to cater our customers",
+              "authorized_brands": [
+                "Schneider",
+                "Decoduct",
+                "Socomec",
+                "Oriental Copper",
+                "MBS",
+                "Pollmann",
+                "Wago",
+                "Phoenix Contact",
+                "Broyce Control",
+                "Eaton",
+                "Connectwell"
+              ],
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.mem.ae",
+                "address": "UAE"
+              }
+            }
+          ],
+          "instrumentation": [
+            {
+              "company_name": "Alphatech",
+              "branch": "Distribution Center",
+              "specialization": "Universal Testing & Measurement Instruments",
+              "description": "Largest distributor of test and measuring instruments with its comprehensive range of instruments from various well known brands",
+              "services": [
+                "Electrical Tester & Equipment",
+                "Electrical Power & Energy Metering",
+                "Physical & Environmental Monitoring",
+                "Thermal Energy & Flow Monitoring",
+                "Field Instrumentation"
+              ],
+              "service_features": [
+                "Lowest price guarantee",
+                "Minimum turnaround time",
+                "Order delivery-tracking",
+                "Dedicated customer service support",
+                "Many other premium services without additional charges"
+              ],
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "https://shop.alphatechgcc.com/",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ]
+        }
+      },
+      "services": {
+        "category_name": "Services",
+        "aara_response": "Wonderful! Our Services division includes:",
+        "service_categories": [
+          {
+            "id": "calibration",
+            "name": "Calibration",
+            "description": "Calibration and Certification Services"
+          },
+          {
+            "id": "freight_solutions",
+            "name": "Freight Solutions",
+            "description": "International freight and logistics solutions"
+          }
+        ],
+        "companies": {
+          "calibration": [
+            {
+              "company_name": "Alphatech Calibration Laboratory",
+              "branch": "Calibration Laboratory - Sharjah",
+              "specialization": "Calibration and Certification Services",
+              "description": "Calibration services for test, measurement and process instruments with categories in electrical, electronic, pressure, temperature, physical/mechanical and other instruments",
+              "services": [
+                "Electrical instrument calibration",
+                "Electronic instrument calibration",
+                "Pressure instrument calibration",
+                "Temperature instrument calibration",
+                "Physical/Mechanical instrument calibration",
+                "Other instrument calibration"
+              ],
+              "facilities": "Well Equipped Calibration Laboratory with Highly Qualified and Experienced Engineers",
+              "certifications": [
+                "ISO 9001:2015 Certified",
+                "ISO 17025:2017 Certified",
+                "EIAC Accredited LB-CAL-023"
+              ],
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.alphatechgcc.com",
+                "address": "Sharjah, UAE"
+              }
+            }
+          ],
+          "freight_solutions": [
+            {
+              "company_name": "Time Cargo",
+              "branch": "UAE Operations",
+              "specialization": "Freight Solutions",
+              "description": "International Freight Forwarding house In UAE, Best service in United Arab Emirates since year 2000, Handle shipments through main ports of UAE, Dubai, Jebel Ali and Sharjah",
+              "services": [
+                "International Freight Forwarding",
+                "FCL (Full Container Load)",
+                "LCL (Less than Container Load)",
+                "Projects",
+                "Fairs",
+                "Exhibitions",
+                "Heavy-lift cargo",
+                "Break-bulk cargo",
+                "Assorted cargo to GCC region"
+              ],
+              "ports_served": [
+                "Dubai",
+                "Jebel Ali",
+                "Sharjah"
+              ],
+              "coverage": "UAE and GCC (Gulf Co-operative Council) region",
+              "established": "Year 2000",
+              "contact": {
+                "email": "info@binghalib.com",
+                "phone": "+971-6-513-5777",
+                "website": "http://www.timecargo.com",
+                "address": "UAE"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "global_contact": {
+      "email": "info@binghalib.com",
+      "phone_numbers": {
+        "sharjah": "+971-6-513-5777",
+        "dubai": "+971-4-207-3777",
+        "abu_dhabi": "+971-2-679-4026",
+        "qatar": "+974-4-408-2555"
+      },
+      "addresses": {
+        "sharjah": "6969, Industrial Area 17, Sharjah, UAE",
+        "dubai": "Al Qusais Industrial Area 4, Dubai, UAE",
+        "abu_dhabi": "M03 KEYCUT Building, Hamdan Street, Abu Dhabi, UAE",
+        "doha": "10069 Al Karajat Ar Rayyan, Qatar"
+      }
+    }
+  }

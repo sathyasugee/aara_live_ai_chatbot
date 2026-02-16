@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+pyyaml
+requests
+beautifulsoup4
+langchain
+langchain-community
+groq
+faiss-cpu
+numpy
+sentence-transformers
+langchain-groq
+numpy
+pyyaml
+lanchain-core
