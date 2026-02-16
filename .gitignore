@@ -4,13 +4,13 @@ env/
 .venv/
 
 # Python cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+#__pycache__/
+#*.pyc
+#*.pyo
+#*.pyd
 
 # Streamlit
-.streamlit/secrets.toml
+#.streamlit/secrets.toml
 
 # Environment variables
 .env
@@ -26,6 +26,6 @@ Thumbs.db
 *.log
 
 # FAISS / vector stores (if regeneratable)
-vector_store/
-*.faiss
-*.pkl
+#vector_store/
+#*.faiss
+#*.pkl
