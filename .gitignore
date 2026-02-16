@@ -16,14 +16,14 @@ env/
 .env
 
 # OS files
-.DS_Store
-Thumbs.db
+#.DS_Store
+#Thumbs.db
 
 # VS Code
-.vscode/
+#.vscode/
 
 # Logs
-*.log
+#*.log
 
 # FAISS / vector stores (if regeneratable)
 #vector_store/
