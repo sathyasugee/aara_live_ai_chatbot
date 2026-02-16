@@ -12,4 +12,4 @@ sentence-transformers
 langchain-groq
 numpy
 pyyaml
-lanchain-core
+langchain-core
